@@ -588,9 +588,12 @@ function clear(){
 }
 
 function main(){
+	start = performance.now()
 	clear();
 	draw();
 	drawMap();
+	end = performance.now()
+	console.log(end - start);
 	setTimeout(main, 1000/FPS);
 }
 
